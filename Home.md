@@ -30,10 +30,10 @@ El enlace al modelo conceptual del ejemplo usando la notación de Chen se encuen
 
 |Nombre|Definición|Dominio|¿Es primaria?|¿Es única?|¿Es obligatoria?|
 |---|---|---|---|---|---|
-|NoIdentificación|
-|Sueldo|
-|Nombres|
-|Apellidos|
+|NoIdentificación|Número de documento del instructor|Cadena de texto con tamaño menor a 11 caracteres|✔️|✔️|✔️|
+|Sueldo|Sueldo que recibe un instructor mensualmente|Número natural entre 0.0 y 10000000.0||||
+|Nombres|Nombre completo del instructor|Cadena de texto con tamaño menor a 50 caracteres|||✔️|
+|Apellidos|Apellidos completos del instructor|Cadena de texto con tamaño menor a 50 caracteres|||✔️|
 
 ### Entidad Suscripción:
 |Nombre|Suscripción|
@@ -43,9 +43,9 @@ El enlace al modelo conceptual del ejemplo usando la notación de Chen se encuen
 
 |Nombre|Definición|Dominio|¿Es primaria?|¿Es única?|¿Es obligatoria?|
 |---|---|---|---|---|---|
-|IdSuscripción|
-|Estado|
-|Precio|
+|IdSuscripción|Identificador único de la suscripción|Número natural entre 1 y 500|✔️|✔️|✔️|
+|Estado|Estado de la suscripción. Puede ser "activo" o "inactivo"|Una cadena de texto con 2 posibles valores: activo o inactivo|||✔️|
+|Precio|Es el precio de la suscripción|Número decimal entre 0.0 y 2000000.0|||✔️|
 
 ### Entidad Acudiente:
 |Nombre|Acudiente|
@@ -55,10 +55,10 @@ El enlace al modelo conceptual del ejemplo usando la notación de Chen se encuen
 
 |Nombre|Definición|Dominio|¿Es primaria?|¿Es única?|¿Es obligatoria?|
 |---|---|---|---|---|---|
-|Nombre|
-|Apellido|
-|Teléfono|
-|Parentesco|
+|Nombres|Nombres del acudiente asociado a un cliente|Cadena de texto con tamaño menor a 50 caracteres|||✔️|
+|Apellidos|Apellidos del acudiente asociado a un cliente|Cadena texto con tamaño menor a 50 caracteres|||✔️|
+|Teléfono|Teléfono del acudiente asociado a un cliente|Cadena de texto con tamaño menor a 11 caracteres||✔️|✔️|
+|Parentesco|Parentesco del acudiente asociado a un cliente|Cadena de texto con tamaño menor a 25 caracteres||✔️|✔️|
 
 ### Entidad TipoSuscripción:
 |Nombre|TipoSuscripción|
