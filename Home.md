@@ -8,7 +8,11 @@ Este ejemplo es **original**. La idea que tuvimos como equipo fue la de adaptar 
 El enlace al modelo conceptual del ejemplo usando la notación de Chen se encuentra [en el siguiente enlace.](https://drive.google.com/file/d/1h7NzFOnP2HZ8ZSzdpOk1uNiFU8zcygUr/view?usp=sharing)
 ### Modelo conceptual usando Datamodeler.
 El proyecto en datamodeler se encuentra en este mismo repositorio.
+
+
 ![](https://github.com/Bloque-SID/problema-de-modelado-t-3/blob/main/Ejercicio%20Gym/Gym%20image.png)
+
+
 
 ## Formato de especificación de las entidades, atributos.
 ### Entidad Cliente:
@@ -74,6 +78,24 @@ El proyecto en datamodeler se encuentra en este mismo repositorio.
 |Tipo|Representa el tiempo de vida de una suscripción de acuerdo al tipo de pago que se realiza.|Cadena de texto con tamaño menor a 11 caracteres. Solo admite los siguientes valores: "Mensual", "Trimestral", "Semestral" y "Anual".||✔️|✔️|
 
 ## Transformación paso a paso del modelo ER a un esquema relacional.
+Las llaves primarias se representarán subrayadas, las llaves foráneas estarán en cuadros de color azul. Se usará el algoritmo de transformación proporcionado en el curso:
+
+## Paso 1
+![image](https://user-images.githubusercontent.com/94185605/235264799-99aa133b-d2c7-4ad5-ae87-3733184ec1d6.png)
+
+## Paso 2
+![image](https://user-images.githubusercontent.com/94185605/235264212-8f2e0b74-90fc-4f60-b77c-88fbe71f2007.png)
+
+## Paso 3
+![image](https://user-images.githubusercontent.com/94185605/235264419-cfebeda5-543c-4d9d-b393-5f513d2a3487.png)
+
+## Paso 4
+![image](https://user-images.githubusercontent.com/94185605/235265004-5d6ccb0c-ce73-4690-8171-9b9ff5b3b98f.png)
+![image](https://user-images.githubusercontent.com/94185605/235265019-dbc705d0-c2c6-4fe3-99f2-78aebc5c6b4d.png)
+
+## Paso 5
+![image](https://user-images.githubusercontent.com/94185605/235265347-4daf4ea6-aa84-4296-b904-9d23f988fa53.png)
+
 
 ## Prompts de ChatGPT.
 <img width="758" alt="image" src="https://user-images.githubusercontent.com/78438087/235225233-3e92b612-96ae-4713-aeb6-2fe3750c0fae.png">
