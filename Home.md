@@ -81,9 +81,11 @@ El proyecto en datamodeler se encuentra en este mismo repositorio.
 Las llaves primarias se representarán subrayadas, las llaves foráneas estarán en cuadros de color azul. Se usará el algoritmo de transformación proporcionado en el curso:
 
 ## Paso 1
+**avillota: acudiente es una entidad débil que debe ser transformada en el paso 2**
 ![image](https://user-images.githubusercontent.com/94185605/235264799-99aa133b-d2c7-4ad5-ae87-3733184ec1d6.png)
 
 ## Paso 2
+**avillota: suscripción es una entidad que debe ser transformada en el paso 1**
 ![image](https://user-images.githubusercontent.com/94185605/235264212-8f2e0b74-90fc-4f60-b77c-88fbe71f2007.png)
 
 ## Paso 3
